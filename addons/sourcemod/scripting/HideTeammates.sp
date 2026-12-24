@@ -28,7 +28,7 @@ public Plugin myinfo =
 	name = "Hide Teammates",
 	author = "DarkerZ [RUS]",
 	description = "Hide players based on individual distances",
-	version = "1.6.7",
+	version = "1.6.8",
 	url = "dark-skill.ru"
 }
 
